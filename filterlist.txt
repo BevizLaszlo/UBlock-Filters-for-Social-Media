@@ -74,8 +74,8 @@ www.facebook.com##.x1us19tq.x1iyjqo2.xdt5ytf.x78zum5 > .x1iyjqo2 li.x1c1uobl.x18
 www.facebook.com###_r_7q_ > div.x193iq5w.x2lah0s.xdt5ytf.x78zum5.x9f619.x1ja2u2z.x1n2onr6:has(span:has-text(/^Reels$/))
 
 ! mobile version:
-facebook.com##body.Android div#screen-root>div>div>div.m:has(div[aria-label="What's on your mind?"]) ~ *
-facebook.com##body.iOS div#screen-root>div>div>div.m:has(div[aria-label="What's on your mind?"]) ~ *
+facebook.com##body.Android div#screen-root>div>div>div.m:has(div[aria-label="What's on your mind? Create a post on Facebook"]) ~ *
+facebook.com##body.iOS div#screen-root>div>div>div.m:has(div[aria-label="What's on your mind? Create a post on Facebook"]) ~ *
 
 facebook.com##body.Android div[role="tablist"] div.bg-s3.m:nth-of-type(4)
 facebook.com##body.Android div[role="tablist"] div.bg-s3.m:nth-of-type(6)
