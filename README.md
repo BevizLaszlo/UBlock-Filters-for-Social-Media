@@ -9,6 +9,11 @@
     <img src="https://img.shields.io/github/stars/BevizLaszlo/UBlock-Filters-for-Social-Media?style=flat-square" alt="GitHub Stars">
   </a>
 </p>
+<p align="center">
+  <a href="https://www.jsdelivr.com/package/gh/BevizLaszlo/UBlock-Filters-for-Social-Media">
+    <img src="https://data.jsdelivr.com/v1/package/gh/BevizLaszlo/UBlock-Filters-for-Social-Media/badge" alt="jsdelivr count">
+  </a>
+</p>
 
 <h1 align="center">uBlock Origin Filters for Social Media</h1>
 
