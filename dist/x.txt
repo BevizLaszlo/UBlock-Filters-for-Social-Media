@@ -3,4 +3,4 @@
 ! Homepage: https://github.com/BevizLaszlo/UBlock-Filters-for-Social-Media
 ! License: MIT
 
-x.com##[aria-label="Timeline: Your Home Timeline"]
+x.com##div:has(>section>h2:has-text(Your Home Timeline))
